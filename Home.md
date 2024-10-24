@@ -76,7 +76,6 @@ Open the browser and navigate to the following address: [http://localhost:4200](
 - [Forms](https://drive.google.com/file/d/1F26649cdSsaxNswOXE-y4sXLYLqyARyH/view)
 - [RxJS](https://slides.com/andreiantal/advanced-observable-patterns-in-angular-apps-with-rxjs)
 - [Ngrx](https://slides.com/andreiantal/ng-ngrx/)
-- [Testing](https://slides.com/andreiantal/ng-unit-test/)
 
 ### WORKSHOP CONTENTS
 - [1. Standalone Components](https://github.com/andrei-antal/db_adv_ws/wiki/1.-Standalone-Components)
